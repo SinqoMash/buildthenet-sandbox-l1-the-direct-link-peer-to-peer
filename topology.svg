@@ -15,6 +15,9 @@ svg{color-scheme:light dark}
 </style>
 <rect class="bg" fill="none" x="0" y="0" width="320" height="286"/>
 <text class="t h" x="48" y="40">Sandbox lesson 1: The Direct Link (Peer-to-Peer)</text>
+<line class="ln" stroke="currentColor" x1="117.0" y1="115.0" x2="114.0" y2="215.0"/>
+<text class="t port" text-anchor="middle" x="115.7" y="160.0">Eth0</text>
+<text class="t port" text-anchor="middle" x="115.3" y="176.0">Eth0</text>
 <rect class="dev" fill="none" stroke="currentColor" rx="8" x="51.0" y="92.0" width="132" height="46"/>
 <text class="t lbl" text-anchor="middle" x="117.0" y="113.0">PC-1</text>
 <text class="t sub" text-anchor="middle" x="117.0" y="128.0">PC</text>
